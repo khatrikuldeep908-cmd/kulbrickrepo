@@ -12,6 +12,11 @@
 
 # COMMAND ----------
 
+# MAGIC %md
+# MAGIC hello
+
+# COMMAND ----------
+
 # MAGIC %%sql
 # MAGIC --Switch current schema 
 # MAGIC use catalog kuldbwr;
